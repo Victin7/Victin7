@@ -73,10 +73,10 @@ Também: **[StockWise](https://github.com/Victin7/Stockwise)**, SaaS de gestão 
 ### ⚡ Mexendo agora
 
 <!--AGORA:INICIO-->
-- **[o-bohemio](https://github.com/Victin7/o-bohemio)** · <sub>atualizado hoje</sub>
-- **[Shakez](https://github.com/Victin7/Shakez)** · <sub>atualizado há 2 dias</sub>
-- **[VinoFlow-Apresentacao](https://github.com/Victin7/VinoFlow-Apresentacao)** · <sub>atualizado há 6 dias</sub>
-- **[Colevo](https://github.com/Victin7/Colevo)**: Salas para a turma da faculdade se organizar: provas, entregas, lembretes por e-mail e materiais em um só lugar. · <sub>atualizado há 7 dias</sub>
+- **[o-bohemio](https://github.com/Victin7/o-bohemio)** · <sub>atualizado ontem</sub>
+- **[Shakez](https://github.com/Victin7/Shakez)** · <sub>atualizado há 3 dias</sub>
+- **[VinoFlow-Apresentacao](https://github.com/Victin7/VinoFlow-Apresentacao)** · <sub>atualizado há 7 dias</sub>
+- **[Colevo](https://github.com/Victin7/Colevo)**: Salas para a turma da faculdade se organizar: provas, entregas, lembretes por e-mail e materiais em um só lugar. · <sub>atualizado há 8 dias</sub>
 <!--AGORA:FIM-->
 
 <sub>Lista atualizada sozinha todo dia com os repositórios em que mexi por último.</sub>
