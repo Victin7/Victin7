@@ -73,10 +73,10 @@ Também: **[StockWise](https://github.com/Victin7/Stockwise)**, SaaS de gestão 
 ### ⚡ Mexendo agora
 
 <!--AGORA:INICIO-->
-- **[sorteio-europa](https://github.com/Victin7/sorteio-europa)** · <sub>atualizado ontem</sub>
-- **[o-bohemio](https://github.com/Victin7/o-bohemio)** · <sub>atualizado há 2 dias</sub>
-- **[Shakez](https://github.com/Victin7/Shakez)** · <sub>atualizado há 6 dias</sub>
-- **[VinoFlow-Apresentacao](https://github.com/Victin7/VinoFlow-Apresentacao)** · <sub>atualizado há 11 dias</sub>
+- **[o-bohemio](https://github.com/Victin7/o-bohemio)** · <sub>atualizado hoje</sub>
+- **[sorteio-europa](https://github.com/Victin7/sorteio-europa)** · <sub>atualizado há 2 dias</sub>
+- **[Shakez](https://github.com/Victin7/Shakez)** · <sub>atualizado há 7 dias</sub>
+- **[VinoFlow-Apresentacao](https://github.com/Victin7/VinoFlow-Apresentacao)** · <sub>atualizado há 12 dias</sub>
 <!--AGORA:FIM-->
 
 <sub>Lista atualizada sozinha todo dia com os repositórios em que mexi por último.</sub>
