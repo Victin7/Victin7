@@ -74,7 +74,7 @@ Também: **[StockWise](https://github.com/Victin7/Stockwise)**, SaaS de gestão 
 
 <!--AGORA:INICIO-->
 - **[cineanjos](https://github.com/Victin7/cineanjos)** · <sub>atualizado hoje</sub>
-- **[azul-e-amarelo](https://github.com/Victin7/azul-e-amarelo)** · <sub>atualizado há 4 dias</sub>
+- **[azul-e-amarelo](https://github.com/Victin7/azul-e-amarelo)** · <sub>atualizado há 5 dias</sub>
 - **[o-bohemio](https://github.com/Victin7/o-bohemio)** · <sub>atualizado há 18 dias</sub>
 - **[sorteio-europa](https://github.com/Victin7/sorteio-europa)** · <sub>atualizado há 21 dias</sub>
 <!--AGORA:FIM-->
